@@ -8,3 +8,4 @@ Skilyrði fyrir vefinn:
     * Innskráning (kannski, veit varla hvað það á að gera).
     * Dynamic routing.
     * MVC structure
+    * CSS grid (semantic ui)
