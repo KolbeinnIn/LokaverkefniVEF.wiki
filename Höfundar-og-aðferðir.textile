@@ -1,11 +1,13 @@
-Framendi: Kolbeinn
-Bakendi: Kolbeinn
+*Verkefnaskipting:*
+* Framendi: Kolbeinn
+* Bakendi: Kolbeinn
+* ...ég er einn
 
-...ég er einn
-
-Tæki og tól:
+*Tæki og tól:*
 * Python
 * Flask
 * sqlite3 / APIs
 * Raspberry pi 3 með Ubuntu Mate 16.04.2(xenial) stýrikerfi í stað digitalocean
+* Semantic ui/js
+
 
