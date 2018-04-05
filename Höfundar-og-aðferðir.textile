@@ -6,7 +6,7 @@
 *Tæki og tól:*
 * Python
 * Flask
-* sqlite3 / APIs
+* Database / APIs
 * Raspberry pi 3 með Ubuntu Mate 16.04.2(xenial) stýrikerfi í stað digitalocean
 * Semantic ui/js
 
