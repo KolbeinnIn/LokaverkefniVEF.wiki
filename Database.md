@@ -1,19 +1,20 @@
 bygging:
-	* id
-	* nafn
-	address
+* id
+* nafn
+* address
+
 stofur:
-	* id
-	* bygging_id
-	* name
+* id
+* bygging_id
+* name
 
 dagar:
-	* id
-	* name
+* id
+* name
 
 timar:
-	* id
-	* stofur_id
-	* timi_fra
-	* timi_til
-	* dagar_id
+* id
+* stofur_id
+* timi_fra
+* timi_til
+* dagar_id
