@@ -5,7 +5,6 @@
 Skilyrði fyrir vefinn:
     * Á forsíðunni á að sýna allar lausar stofur í augnablikinu.
     * Hægt á að vera að leita að lausum stofum á tilteknum tíma.
-    * Innskráning (kannski, veit varla hvað það á að gera).
     * Dynamic routing.
     * MVC structure
     * CSS grid (semantic ui)
