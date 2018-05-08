@@ -1,2 +1,2 @@
 ## Stutt verkefnalýsing:
-Einföld notendavæn vefsíða sem sýnir lausar stofur í Tækniskólanum, á forsíðu eru stofur sem eru lausar á þeim tíma og hægt er að velja annan tíma. sjá [verkefnalýsingu](https://github.com/KolbeinnIn/LokaverkefniVEF/wiki/Verkefnal%C3%BDsing)
+Einföld notendavæn vefsíða sem sýnir lausar stofur í Tækniskólanum, á forsíðu eru stofur sem eru lausar á þeim tíma og hægt er að velja annan tíma. Fyrir nánari upplýsingar sjá [verkefnalýsingu](https://github.com/KolbeinnIn/LokaverkefniVEF/wiki/Verkefnal%C3%BDsing)
