@@ -2,3 +2,4 @@
 * "Verkefnalýsing":https://github.com/KolbeinnIn/LokaverkefniVEF/wiki/Verkefnal%C3%BDsing
 * "Database structure":https://github.com/KolbeinnIn/LokaverkefniVEF/wiki/Database
 * "Samantekt":https://github.com/KolbeinnIn/LokaverkefniVEF/wiki/Samantekt
+* "Project":https://github.com/KolbeinnIn/LokaverkefniVEF/projects/1
