@@ -3,3 +3,4 @@
 * "Database structure":https://github.com/KolbeinnIn/LokaverkefniVEF/wiki/Database
 * "Samantekt":https://github.com/KolbeinnIn/LokaverkefniVEF/wiki/Samantekt
 * "Project":https://github.com/KolbeinnIn/LokaverkefniVEF/projects/1
+* "Lausar stofur vefsíðan":http://http://159.65.192.80/
