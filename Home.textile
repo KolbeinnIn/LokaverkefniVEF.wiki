@@ -1,4 +1,4 @@
 * "Höfundar og aðferðir":https://github.com/KolbeinnIn/LokaverkefniVEF/wiki/H%C3%B6fundar-og-a%C3%B0fer%C3%B0ir
 * "Verkefnalýsing":https://github.com/KolbeinnIn/LokaverkefniVEF/wiki/Verkefnal%C3%BDsing
 * "Database structure":https://github.com/KolbeinnIn/LokaverkefniVEF/wiki/Database
-* "Skýrla":https://github.com/KolbeinnIn/LokaverkefniVEF/wiki/Sk%C3%BDrsla
+* "Samantekt":https://github.com/KolbeinnIn/LokaverkefniVEF/wiki/Samantekt
