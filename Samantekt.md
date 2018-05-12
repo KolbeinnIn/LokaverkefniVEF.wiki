@@ -12,4 +12,4 @@ Verkefni gekk vel.
 ***
 
 Næstu skref væru að fá upplýsingar um lausar stofur frá öðrum framhaldsskólum og aðlaða kóðan að þeim líka (það væri ekki mikil breyting vegna ég kóðaði með það í huga) þannig að þetta yrði að þjónustu, græða smá á því kannski.
-Annars er ekkert annað nema að færa vefinn yfir á raspberry pi þannig ég þyrfti ekki að borga fyrir hýsil.
+Annars er ekkert annað nema að færa vefinn yfir á raspberry pi þannig ég þyrfti ekki að borga fyrir hýsil og þess get ég haft vefinn opinn eins lengi og hægt er.
