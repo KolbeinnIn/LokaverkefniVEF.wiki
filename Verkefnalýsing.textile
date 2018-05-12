@@ -10,4 +10,4 @@ Skilyrði fyrir vefinn:
     * Hægt á að vera að leita að lausum stofum á tilteknum tíma.
     * Dynamic routing.
     * MVC structure
-    * CSS grid (semantic ui)
+    * Semantic ui
