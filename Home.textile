@@ -6,3 +6,4 @@
 * "kolbeinn.xyz":http://kolbeinn.xyz
 ef vesen er með domain-ið þá:
 * "Vefsíða":http://159.65.192.80/
+* "Myndband":https://youtu.be/F4fmlSt4Sys
